@@ -32,4 +32,4 @@ To run this project locally, clone the repository and configure your credentials
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/your-username/dk-assistant.git](https://github.com/your-username/dk-assistant.git)
+   https://github.com/durgaprajapati083/ai_assistant.git
